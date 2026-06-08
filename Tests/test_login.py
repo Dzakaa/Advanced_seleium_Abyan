@@ -12,7 +12,7 @@ def load_data_from_csv(file_path):
     return data
 
 # Load data dari folder data/user_data.csv
-test_data = load_data_from_csv("data/user_data.csv")
+test_data = load_data_from_csv("Data/user_data.csv")
 
 @pytest.mark.parametrize("username, password, scenario", test_data)
 def test_login_saucedemo(driver, username, password, scenario):
