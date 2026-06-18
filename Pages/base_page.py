@@ -24,3 +24,5 @@ class BasePage:
     def get_text(self, locator):
         """Mengambil teks dari suatu elemen web"""
         return self.find_element(locator).text
+    
+    // test
